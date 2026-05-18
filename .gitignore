@@ -1,0 +1,71 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.pyo
+*.owl
+*.o
+*.so
+*.dll
+*.exe
+*.dSYM
+*.exists
+*.exe
+*.out
+*.app
+*.C-compile
+*.cmake
+*.cmake-build-dir
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Android
+**/android/**/local.properties
+**/android/**/generated.properties
+**/android/app/src/main/res/values-strings.xml
+**/android/app/src/main/res/values-strings.txt
+**/android/app/src/main/res/values-strings.xml.bak
+**/android/app/src/main/res/values-strings.txt.bak
+**/android/app/src/main/res/values-strings.xml.old
+**/android/app/src/main/res/values-strings.txt.old
+**/android/app/src/main/res/values-strings.xml.new
+**/android/app/src/main/res/values-strings.txt.new
+**/android/app/src/main/res/values-strings.xml.tmp
+**/android/app/src/main/res/values-strings.txt.tmp
+**/android/app/src/main/res/values-strings.xml.backup
+**/android/app/src/main/res/values-strings.txt.backup
+**/android/app/src/main/res/values-strings.xml.orig
+**/android/app/src/main/res/values-strings.txt.orig
+**/android/app/src/main/res/values-strings.xml.saved
+**/android/app/src/main/res/values-strings.txt.saved
+
+# iOS
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/flutter_export_environment.sh.bak
+**/ios/Flutter/flutter_export_environment.sh.old
+**/ios/Flutter/flutter_export_environment.sh.new
+**/ios/Flutter/flutter_export_environment.sh.tmp
+**/ios/Flutter/flutter_export_environment.sh.backup
+**/ios/Flutter/flutter_export_environment.sh.orig
+**/ios/Flutter/flutter_export_environment.sh.saved
+**/ios/Podfile.lock
+**/ios/Pods/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
